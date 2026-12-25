@@ -20,6 +20,14 @@
 
 GloWeather shows the weather forecast and estimates the risk of icy roads and frost on your car's windshield. It uses current, previous-day and forecast weather conditions to help you plan ahead.
 
+## Screenshots
+
+<div align="center">
+  <img src="grafiki/screenshots/main.webp" width="30%" alt="Main screen">
+  <img src="grafiki/screenshots/details.webp" width="30%" alt="Weather details">
+  <img src="grafiki/screenshots/settings.webp" width="30%" alt="Settings">
+</div>
+
 ## Features
 
 - Current weather and hourly forecasts
