@@ -1,0 +1,8 @@
+GloWeather — End User License Agreement
+Copyright (c) 2026 xYakoob. All rights reserved.
+
+xYakoob grants you a free, non-exclusive, non-transferable license to download the official APK, install it on your own devices, and use the application for personal, non-commercial purposes. You may share links to official releases.
+
+Without prior written permission, redistribution of copies of the application (including modified versions), resale, sublicensing, and reuse of protected application assets in other products are prohibited. Misrepresentation of authorship and removal of attribution for deceptive purposes are prohibited.
+
+These terms apply only to materials for which the licensor holds the relevant rights. Third-party libraries, weather data and other third-party materials remain subject to their respective licenses. Nothing in this agreement restricts rights granted by mandatory law or the GitHub Terms of Service.
